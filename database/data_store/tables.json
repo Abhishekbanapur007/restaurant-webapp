@@ -1,0 +1,52 @@
+[
+  {
+    "tableNumber": 1,
+    "seats": 2,
+    "status": "Available"
+  },
+  {
+    "tableNumber": 2,
+    "seats": 2,
+    "status": "Available"
+  },
+  {
+    "tableNumber": 3,
+    "seats": 4,
+    "status": "Available"
+  },
+  {
+    "tableNumber": 4,
+    "seats": 4,
+    "status": "Available"
+  },
+  {
+    "tableNumber": 5,
+    "seats": 4,
+    "status": "Available"
+  },
+  {
+    "tableNumber": 6,
+    "seats": 6,
+    "status": "Available"
+  },
+  {
+    "tableNumber": 7,
+    "seats": 6,
+    "status": "Available"
+  },
+  {
+    "tableNumber": 8,
+    "seats": 8,
+    "status": "Reserved"
+  },
+  {
+    "tableNumber": 9,
+    "seats": 8,
+    "status": "Available"
+  },
+  {
+    "tableNumber": 10,
+    "seats": 12,
+    "status": "Available"
+  }
+]

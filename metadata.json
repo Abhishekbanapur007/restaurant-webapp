@@ -1,0 +1,6 @@
+{
+  "name": "Aura Dine",
+  "description": "A premium, futuristic, and highly aesthetic glassmorphic restaurant reserving and booking app with customizable table sizes, real-time total order calculations, cart summary, and booking receipt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

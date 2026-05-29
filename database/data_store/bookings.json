@@ -1,0 +1,53 @@
+[
+  {
+    "customerName": "ffff",
+    "customerEmail": "effdceef@gmail.com",
+    "customerPhone": "545181541",
+    "tableNumber": 8,
+    "seatsCount": 8,
+    "bookingDate": "2026-05-30",
+    "bookingTime": "19:00",
+    "foodOrdered": [
+      {
+        "id": "s1",
+        "name": "Gobi Manchurian",
+        "price": 220,
+        "category": "Starters",
+        "quantity": 1
+      },
+      {
+        "id": "s2",
+        "name": "Chilli Paneer",
+        "price": 280,
+        "category": "Starters",
+        "quantity": 1
+      },
+      {
+        "id": "s3",
+        "name": "Baby Corn Fry",
+        "price": 240,
+        "category": "Starters",
+        "quantity": 1
+      },
+      {
+        "id": "s4",
+        "name": "Veg Crispy",
+        "price": 260,
+        "category": "Starters",
+        "quantity": 1
+      },
+      {
+        "id": "s5",
+        "name": "Mushroom Pepper Fry",
+        "price": 290,
+        "category": "Starters",
+        "quantity": 1
+      }
+    ],
+    "totalBill": 1354.5,
+    "status": "Confirmed",
+    "trackingStatus": "Preparing",
+    "createdAt": "2026-05-29T18:16:30.158Z",
+    "_id": "book_vi1u0psji"
+  }
+]
